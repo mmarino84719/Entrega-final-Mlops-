@@ -1,0 +1,15 @@
+data_path: "https://raw.githubusercontent.com/datasciencedojo/datasets/master/titanic.csv"
+target: "Survived"
+test_size: 0.2
+random_state: 42
+
+model:
+  type: "RandomForestClassifier"
+  params:
+    n_estimators: 100
+    max_depth: 5
+    random_state: 42
+
+mlflow:
+  experiment_name: "titanic_mlops"
+  tracking_uri: "file:./mlruns"
